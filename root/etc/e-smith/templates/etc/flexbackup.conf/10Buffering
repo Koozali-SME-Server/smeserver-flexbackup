@@ -1,0 +1,5 @@
+{# Buffering}
+$buffer      = '{ $flexbackup{BufferProg} || 'buffer' }'; {# name of buffer program to help streaming}
+$buffer_megs = '{ $flexbackup{BufferMegs} || '20' }';     {# buffer memory size (in megabytes)}
+$pad_blocks  = 'true';  {# true to pad blocks to blocksize}
+

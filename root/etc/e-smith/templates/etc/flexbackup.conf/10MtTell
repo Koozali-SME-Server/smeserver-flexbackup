@@ -1,0 +1,5 @@
+{
+    $OUT =<<'HERE';
+$mt{'tell'} = 'status';
+HERE
+}

@@ -1,0 +1,4 @@
+{# If true (default), level zero "set" assumes you want to erase and use
+# a new tape. If false, level zero "set" appends like all other backups}
+$erase_tape_set_level_zero = 'true';
+

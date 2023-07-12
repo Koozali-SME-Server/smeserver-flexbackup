@@ -1,0 +1,4 @@
+{# File extensions that should not be compressed (seperate with spaces)
+# For afio and zip only (since they do each file individually)}
+$nocompress_types = 'mp3 Z z gz gif zip lha jpeg jpg taz tgz deb rpm bz2';
+

@@ -1,0 +1,4 @@
+{# Compression}
+$compress    = 'gzip';  {# one of false/gzip/bzip2/compress/hardware}
+$compr_level = '4';     {# compression level (1-9) (for gzip/bzip2/zip)}
+

@@ -1,0 +1,4 @@
+$type = '{# Archive type?  afio, dump, tar, cpio, or zip
+    my $type = $flexbackup{Type} || 'tar';
+    $OUT = "$type";
+}';

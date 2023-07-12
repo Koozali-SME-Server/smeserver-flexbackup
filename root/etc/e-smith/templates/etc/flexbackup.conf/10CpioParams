@@ -1,0 +1,6 @@
+{# ----------------------------------------------------------------------
+# Parameters for 'cpio' only
+
+# Format of cpio archive}
+$cpio_format = 'newc';
+

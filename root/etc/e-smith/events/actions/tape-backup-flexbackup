@@ -1,0 +1,4 @@
+#! /bin/sh
+
+cd /
+exec /usr/bin/flexbackup -set all -noreten

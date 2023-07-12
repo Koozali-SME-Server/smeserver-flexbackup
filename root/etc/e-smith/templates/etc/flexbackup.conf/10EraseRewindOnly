@@ -1,0 +1,6 @@
+# Set this to "true" to make erase operations just rewind - not really
+# call "mt erase".  For some tape drives, erase takes hours rather
+# than seconds.
+$erase_rewind_only = '{
+    $flexbackup{erase_rewind_only} || 'false'
+}';

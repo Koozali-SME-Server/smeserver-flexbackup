@@ -1,0 +1,11 @@
+{# ----------------------------------------------------------------------
+# Parameters for 'dump' only
+
+# Estimated tape size (in kilobytes). This number doesn't really do much
+# but help 'dump' get size estimates if set to zero uses 'dump -a'}
+$dump_length = '0';
+{
+# True to use /etc/dumpdates (could mess things up if you dump subdirectories
+# of mount points).  False to use flexbackup's timestamps.}
+$dump_use_dumpdates = 'false';
+

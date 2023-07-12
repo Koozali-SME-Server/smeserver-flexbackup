@@ -1,0 +1,4 @@
+{# Span across filesytems? ("dump" will ignore this option)
+# Set to "false" (don't) , "local" (all but nfs), or "all" (everything)}
+$traverse_fs = 'false';
+

@@ -1,0 +1,13 @@
+{
+# Block size (k) to use (default for most things is 10)
+# mt_var_blksize says to use "variable" block size for the tape device
+# (mt setblk 0)
+# If false, will use the $blksize parameter above. All non-mt commands
+# will still use $blksize regardless of this value.
+    my $blksize = $flexbackup{Blocksize} || '32';
+    $OUT = '$blksize = "' . $blksize . '";';
+    $OUT .= "\n";
+
+    my $mt_blksize = $flexbackup{TapeBlocksize} || '0';
+    $OUT .= '$mt_blksize = "' . $mt_blksize . '";';
+}
