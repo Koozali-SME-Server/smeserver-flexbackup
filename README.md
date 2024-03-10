@@ -1,12 +1,13 @@
-# <img src="https://www.koozali.org/images/koozali/Logo/Png/Koozali_logo_2016.png" width="25%" vertical="auto" style="vertical-align:bottom"> e-smith-flexbackup
+# <img src="https://www.koozali.org/images/koozali/Logo/Png/Koozali_logo_2016.png" width="25%" vertical="auto" style="vertical-align:bottom"> smeserver-flexbackup
 
-SMEServer Koozali developed git repo for e-smith-flexbackup smeserver
+SMEServer Koozali developed git repo for smeserver-flexbackup smeserver
 
 ## Wiki
 <br />https://wiki.koozali.org/
 
 ## Bugzilla
-Show list of outstanding bugs: [here](https://bugs.koozali.org/buglist.cgi?component=e-smith-flexbackup&product=SME%20Server%2010.X&query_format=advanced&limit=0&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&bug_status=CONFIRMED)
+Show list of outstanding bugs: [here](https://bugs.koozali.org/buglist.cgi?component=smeserver-flexbackup&product=SME%20Server%2010.X&query_format=advanced&limit=0&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&bug_status=CONFIRMED)\
+And a list of outstanding Legacy bugs: (e-smith-flexbackup) [here](https://bugs.koozali.org/buglist.cgi?component=e-smith-flexbackup&product=SME%20Server%2010.X&query_format=advanced&limit=0&bug_status=UNCONFIRMED&bug_status=NEW&bug_status=ASSIGNED&bug_status=REOPENED&bug_status=CONFIRMED)
 
 ## Description
 
@@ -14,4 +15,4 @@ Show list of outstanding bugs: [here](https://bugs.koozali.org/buglist.cgi?compo
 *Once it has been checked, then this comment will be deleted*
 <br />
 
-e-smith-FlexBackup is a powerful and versatile software solution for managing and backing up important data. It provides a comprehensive set of tools for creating backups, scheduling them, and restoring them when necessary. It also offers a rich set of features to help users customize their backup policies and even automate them. With these features, users can easily manage multiple backups, set up scheduled backups, and monitor the status of their backups. Best of all, the e-smith-FlexBackup software is available for free, making it accessible to everyone.
+smeserver-FlexBackup is a powerful and versatile software solution for managing and backing up important data. It provides a comprehensive set of tools for creating backups, scheduling them, and restoring them when necessary. It also offers a rich set of features to help users customize their backup policies and even automate them. With these features, users can easily manage multiple backups, set up scheduled backups, and monitor the status of their backups. Best of all, the smeserver-FlexBackup software is available for free, making it accessible to everyone.

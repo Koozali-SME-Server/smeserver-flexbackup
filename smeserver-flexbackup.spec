@@ -1,10 +1,10 @@
 # $Id: e-smith-flexbackup.spec,v 1.3 2021/01/06 19:30:57 jpp Exp $
 
-Summary: Adds daily flexbackup backup to tape to e-smith
-%define name e-smith-flexbackup
+Summary: Adds daily flexbackup backup to tape to smeserver
+%define name smeserver-flexbackup
 Name: %{name}
 %define version 2.6.0
-%define release 4
+%define release 5
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -22,11 +22,15 @@ Requires: e-smith-lib >= 1.15.1-19
 BuildRequires: e-smith-devtools >= 1.13.1-03
 AutoReqProv: no
 
+Provides: e-smith-flexbackup
 %description
 This package configures flexbackup and sets up a daily cron job
 to run a backup to tape.
 
 %changelog
+* Mon Mar 11 2024 rename-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 2.6.0-5.sme
+- Rename to smeserver-flexbackup [SME: 12359]
+
 * Wed Jul 12 2023 cvs2git.sh aka Brian Read <brianr@koozali.org> 2.6.0-4.sme
 - Roll up patches and move to git repo [SME: 12338]
 
