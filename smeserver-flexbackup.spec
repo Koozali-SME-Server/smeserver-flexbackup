@@ -4,7 +4,7 @@ Summary: Adds daily flexbackup backup to tape to smeserver
 %define name smeserver-flexbackup
 Name: %{name}
 %define version 11.0.0
-%define release 1
+%define release 2
 Version: %{version}
 Release: %{release}%{?dist}
 License: GPL
@@ -12,14 +12,14 @@ Group: Networking/Daemons
 Source: %{name}-%{version}.tar.xz
 BuildRoot: /var/tmp/%{name}-%{version}-%{release}-buildroot
 BuildArchitectures: noarch
-Requires: e-smith-base, flexbackup, dump
+Requires: smeserver-base, flexbackup, dump
 Requires: buffer
 Requires: mbuffer
 Requires: tar
 Requires: gzip
-Requires: e-smith-backup >= 1.11.0-46
-Requires: e-smith-lib >= 1.15.1-19
-BuildRequires: e-smith-devtools >= 1.13.1-03
+Requires: smeserver-backup >= 1.11.0-46
+Requires: smeserver-lib >= 1.15.1-19
+BuildRequires: smeserver-devtools >= 1.13.1-03
 AutoReqProv: no
 
 Provides: e-smith-flexbackup
@@ -28,6 +28,9 @@ This package configures flexbackup and sets up a daily cron job
 to run a backup to tape.
 
 %changelog
+* Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-2.sme
+- Change Requires: e-smith- to Requires:smeserver-
+
 * Sat Mar 23 2024 Brian Read <brianr@koozali.org>11.0.0-1.sme
 - Update Release and Version to base version and 1st release for SME11 [SME: 12518]
 
