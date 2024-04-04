@@ -27,9 +27,9 @@ $event = "restore-tape";
 event_link("tape-restore-flexbackup", $event, "10");
 
 #--------------------------------------------------
-# functions for e-smith-flexbackup-updat
+# functions for smeserver-flexbackup-updat
 #--------------------------------------------------
-$event="e-smith-flexbackup-update";
+$event="smeserver-flexbackup-update";
 templates2events("/etc/flexbackup.conf", $event);
 # systemd-specific action mandatory for this package-update event
 
